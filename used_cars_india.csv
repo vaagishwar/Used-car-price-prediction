@@ -1,0 +1,501 @@
+Brand,Model,Year,KM_Driven,Fuel_Type,Transmission,Owner_Type,Mileage_kmpl,Engine_cc,Selling_Price_INR
+Volkswagen,Ameo,2013,132449,Petrol,Manual,Fourth & Above Owner,14.1,1034,1864000.0
+Maruti,Baleno,2013,60891,CNG,Manual,Fourth & Above Owner,15.5,1196,1625000.0
+Mahindra,XUV500,2005,77251,CNG,Manual,Third Owner,24.2,1840,428000.0
+Hyundai,i20,2014,148773,LPG,Automatic,Third Owner,18.1,1261,2436000.0
+Hyundai,i10,2005,64505,CNG,Manual,Second Owner,13.3,1910,346000.0
+Honda,WR-V,2017,11073,LPG,Automatic,Third Owner,10.7,1636,1315000.0
+Honda,Jazz,2017,133963,Petrol,Automatic,First Owner,13.6,1403,450000.0
+Maruti,Alto,2014,84716,Diesel,Manual,First Owner,13.0,1750,636000.0
+Mahindra,Scorpio,2005,8939,CNG,Manual,Fourth & Above Owner,11.7,805,1860000.0000000002
+Mahindra,XUV500,2022,61121,Petrol,Manual,Fourth & Above Owner,21.4,2101,1723999.9999999998
+Mahindra,XUV500,2018,21983,LPG,Manual,First Owner,16.3,1137,2037000.0
+Honda,Amaze,2010,76853,Petrol,Automatic,Fourth & Above Owner,13.3,896,268000.0
+Honda,City,2015,111728,Petrol,Manual,Second Owner,18.3,1682,463999.99999999994
+Mahindra,Scorpio,2011,112099,Diesel,Manual,First Owner,21.4,2047,1525000.0
+Maruti,Baleno,2009,55772,Petrol,Manual,Fourth & Above Owner,23.6,1191,1698000.0
+Mahindra,XUV500,2019,108840,Diesel,Automatic,Second Owner,23.9,1115,672000.0
+Hyundai,i20,2008,95955,Petrol,Automatic,Fourth & Above Owner,23.1,2002,1515000.0
+Volkswagen,Ameo,2005,80476,Petrol,Automatic,Third Owner,22.5,1928,2130000.0
+Chevrolet,Sail,2006,18765,Diesel,Manual,First Owner,17.4,1606,2178000.0
+Volkswagen,Taigun,2009,61895,CNG,Automatic,Fourth & Above Owner,24.4,1718,1348000.0
+Mahindra,TUV300,2017,36815,Petrol,Manual,Fourth & Above Owner,12.5,2180,337000.0
+Tata,Nano,2006,61068,LPG,Automatic,Second Owner,18.9,2102,747000.0
+Renault,Duster,2012,31513,LPG,Manual,Third Owner,12.5,2146,2018000.0
+Tata,Nano,2008,122050,Petrol,Automatic,Fourth & Above Owner,17.6,1838,801000.0
+Mahindra,Scorpio,2022,145829,CNG,Automatic,Third Owner,11.3,1481,1390000.0
+Maruti,Alto,2020,115406,Diesel,Automatic,Fourth & Above Owner,22.5,835,1554000.0
+Hyundai,Creta,2021,25529,CNG,Manual,Third Owner,17.9,1793,1183000.0
+Chevrolet,Cruze,2012,115978,Petrol,Automatic,First Owner,20.8,1722,757000.0
+Maruti,Dzire,2019,8963,LPG,Automatic,Fourth & Above Owner,23.9,1830,767000.0
+Honda,Jazz,2011,7039,Diesel,Automatic,Second Owner,13.4,1042,1273000.0
+Renault,Kiger,2005,127375,LPG,Automatic,Third Owner,18.7,866,1269000.0
+Tata,Nexon,2013,83597,Petrol,Manual,Second Owner,16.3,1078,1353000.0
+Renault,Duster,2014,65436,Diesel,Manual,Second Owner,11.9,1800,1857000.0
+Tata,Nexon,2016,134686,Petrol,Automatic,Second Owner,12.1,1780,245000.00000000003
+Tata,Tigor,2011,148022,Petrol,Automatic,First Owner,11.3,1369,1617000.0000000002
+Chevrolet,Cruze,2006,59102,CNG,Automatic,Fourth & Above Owner,11.7,1067,1253000.0
+Honda,City,2008,57863,LPG,Automatic,Fourth & Above Owner,16.0,1575,1497000.0
+Volkswagen,Ameo,2021,94127,CNG,Automatic,Fourth & Above Owner,13.4,1468,836999.9999999999
+Honda,Amaze,2011,114623,CNG,Manual,Fourth & Above Owner,19.5,1609,2184000.0
+Volkswagen,Vento,2020,112665,CNG,Manual,Fourth & Above Owner,20.7,853,2342000.0
+Ford,Ecosport,2012,71419,CNG,Automatic,Third Owner,23.6,2192,2098000.0
+Volkswagen,Polo,2011,110262,Petrol,Manual,First Owner,17.5,1633,572000.0
+Maruti,Alto,2018,140170,Diesel,Manual,Third Owner,16.1,1648,1517000.0
+Hyundai,Verna,2016,14216,LPG,Manual,First Owner,17.1,1834,2251000.0
+Toyota,Fortuner,2015,138150,CNG,Manual,Second Owner,22.2,1002,1245000.0
+Toyota,Glanza,2015,91100,Diesel,Automatic,First Owner,10.7,1622,852000.0
+Renault,Kiger,2008,75800,Petrol,Manual,First Owner,14.6,2025,1104000.0
+Mahindra,Bolero,2011,100760,Diesel,Manual,First Owner,16.5,1569,2062000.0
+Mahindra,Scorpio,2018,56887,Petrol,Manual,Third Owner,21.0,868,1529000.0
+Renault,Triber,2021,147873,CNG,Automatic,First Owner,20.8,1011,760000.0
+Mahindra,TUV300,2006,109060,Petrol,Automatic,Second Owner,24.3,1223,1611000.0
+Chevrolet,Spark,2021,47467,LPG,Manual,Third Owner,12.5,1498,163000.0
+Hyundai,Creta,2014,24790,Diesel,Manual,First Owner,11.3,2197,1515000.0
+Renault,Triber,2009,125270,Diesel,Automatic,First Owner,10.7,1192,1178000.0
+Ford,Aspire,2017,96044,LPG,Automatic,Third Owner,12.9,1849,293000.0
+Volkswagen,Taigun,2017,61825,Petrol,Automatic,First Owner,16.3,1933,422000.0
+Maruti,Swift,2020,145518,Diesel,Manual,Fourth & Above Owner,21.2,947,969000.0
+Mahindra,XUV500,2016,65683,CNG,Automatic,Fourth & Above Owner,16.4,2164,2497000.0
+Ford,Endeavour,2010,17515,CNG,Automatic,First Owner,10.6,1123,1780000.0
+Volkswagen,Ameo,2018,119495,LPG,Automatic,Fourth & Above Owner,20.0,1155,964000.0
+Tata,Tigor,2011,64097,CNG,Automatic,Second Owner,18.6,2076,2203000.0
+Mahindra,XUV500,2011,123652,Petrol,Automatic,Third Owner,23.8,2165,1422000.0
+Renault,Duster,2018,64445,Petrol,Automatic,Third Owner,23.7,1793,2127000.0
+Honda,Amaze,2020,69270,LPG,Automatic,Third Owner,14.5,1605,999000.0
+Toyota,Fortuner,2011,71261,LPG,Manual,Third Owner,20.1,2191,499000.0
+Ford,Ecosport,2019,127641,LPG,Automatic,First Owner,15.2,1927,806000.0
+Maruti,Swift,2022,59169,Diesel,Manual,Second Owner,21.1,2122,888000.0000000001
+Ford,Ecosport,2022,90943,Petrol,Automatic,Second Owner,23.8,2029,1073000.0
+Volkswagen,Vento,2008,146389,CNG,Automatic,Fourth & Above Owner,11.8,2126,877999.9999999999
+Maruti,Alto,2006,136431,CNG,Manual,Third Owner,14.1,1214,2195000.0
+Toyota,Fortuner,2021,46469,Diesel,Manual,First Owner,20.6,938,1616000.0
+Mahindra,Scorpio,2020,92131,Petrol,Manual,Third Owner,24.9,1153,1268000.0
+Renault,Kwid,2016,57400,Petrol,Manual,First Owner,13.2,1629,2334000.0
+Chevrolet,Sail,2022,117556,Petrol,Manual,Fourth & Above Owner,19.9,901,2093000.0
+Maruti,Swift,2011,105318,Diesel,Manual,First Owner,20.5,1119,1569000.0
+Hyundai,i20,2022,48579,CNG,Manual,Third Owner,10.6,1924,1258000.0
+Honda,WR-V,2022,82649,Diesel,Automatic,Third Owner,17.8,965,1347000.0
+Chevrolet,Beat,2006,18383,CNG,Automatic,First Owner,19.1,1496,2050000.0
+Hyundai,Verna,2022,109733,Petrol,Manual,Fourth & Above Owner,11.9,1830,2041000.0
+Maruti,Alto,2010,16810,Petrol,Automatic,Third Owner,21.3,1102,2289000.0
+Honda,City,2009,74597,CNG,Automatic,First Owner,20.4,2136,1973999.9999999998
+Honda,Amaze,2020,81365,CNG,Manual,Second Owner,20.6,1689,550000.0
+Chevrolet,Spark,2013,12005,Petrol,Manual,Fourth & Above Owner,11.3,1180,803999.9999999999
+Toyota,Innova,2007,149604,Diesel,Automatic,Fourth & Above Owner,14.3,1153,1372000.0
+Tata,Tigor,2012,127875,CNG,Manual,Second Owner,19.5,1940,863000.0000000001
+Ford,Figo,2021,83111,Diesel,Automatic,First Owner,12.7,1878,366000.0
+Renault,Duster,2022,128207,LPG,Automatic,First Owner,12.8,1719,772000.0
+Renault,Kiger,2011,6696,LPG,Manual,Fourth & Above Owner,23.6,2060,603000.0
+Chevrolet,Beat,2022,36848,Diesel,Manual,First Owner,10.3,934,304000.0
+Chevrolet,Beat,2016,34544,Petrol,Manual,Fourth & Above Owner,16.9,1450,1468000.0
+Ford,Endeavour,2005,32006,CNG,Automatic,First Owner,10.1,937,908000.0
+Hyundai,Verna,2007,140476,LPG,Manual,First Owner,19.5,1247,596000.0
+Hyundai,i20,2008,130627,Diesel,Automatic,Third Owner,15.9,1437,1341000.0
+Maruti,Baleno,2010,17889,Petrol,Manual,Fourth & Above Owner,15.9,1400,441000.0
+Volkswagen,Polo,2005,22960,Petrol,Automatic,First Owner,23.3,1453,1838000.0
+Renault,Kiger,2017,47231,Petrol,Automatic,Third Owner,24.8,1155,2110000.0
+Hyundai,Verna,2020,60120,Diesel,Manual,Fourth & Above Owner,18.8,1497,256000.0
+Volkswagen,Polo,2008,73814,CNG,Automatic,First Owner,16.2,1095,1329000.0
+Ford,Figo,2009,33196,CNG,Manual,Third Owner,10.1,1037,2445000.0
+Honda,WR-V,2006,124511,Diesel,Automatic,Fourth & Above Owner,11.9,879,1622000.0
+Maruti,Alto,2016,33966,Petrol,Automatic,Second Owner,20.6,1655,1759000.0
+Ford,Figo,2021,43573,LPG,Manual,First Owner,11.7,1839,1333000.0
+Chevrolet,Sail,2015,10535,Petrol,Automatic,First Owner,10.2,998,227999.99999999997
+Hyundai,i20,2011,120712,Diesel,Automatic,Second Owner,20.2,1467,213000.0
+Maruti,Baleno,2010,128611,LPG,Automatic,Fourth & Above Owner,14.9,1193,1590000.0
+Mahindra,Bolero,2017,53773,Diesel,Manual,Second Owner,22.7,1987,1851000.0000000002
+Toyota,Fortuner,2014,6720,Petrol,Manual,Third Owner,23.8,2146,1777000.0
+Toyota,Innova,2011,43919,Petrol,Manual,Second Owner,13.9,1369,941000.0
+Hyundai,i20,2014,149766,CNG,Automatic,Fourth & Above Owner,23.7,1400,1069000.0
+Toyota,Glanza,2011,74485,Petrol,Manual,Third Owner,24.6,1429,1405000.0
+Honda,WR-V,2017,89388,CNG,Automatic,First Owner,19.3,1508,1038000.0000000001
+Toyota,Glanza,2016,124371,Diesel,Automatic,First Owner,21.6,1503,884000.0
+Toyota,Glanza,2012,109847,CNG,Automatic,Second Owner,10.3,1853,590000.0
+Volkswagen,Taigun,2017,9563,Diesel,Automatic,First Owner,15.2,1142,2420000.0
+Maruti,Baleno,2021,36902,CNG,Automatic,Fourth & Above Owner,20.9,2157,2203000.0
+Renault,Triber,2011,85426,Petrol,Manual,Second Owner,13.2,1915,955000.0000000001
+Tata,Nexon,2017,92552,Petrol,Automatic,Fourth & Above Owner,24.1,1301,757000.0
+Volkswagen,Vento,2015,128393,Petrol,Manual,Third Owner,23.8,1458,548000.0
+Toyota,Glanza,2014,46330,Diesel,Automatic,Second Owner,11.3,2153,1032000.0
+Hyundai,Verna,2007,119132,LPG,Manual,First Owner,24.7,1255,628000.0
+Hyundai,i10,2015,21765,CNG,Automatic,Third Owner,23.2,834,805000.0000000001
+Chevrolet,Beat,2014,43190,Petrol,Manual,First Owner,21.7,1033,1564000.0
+Ford,Figo,2013,128993,Petrol,Manual,Fourth & Above Owner,20.8,1224,2306000.0
+Hyundai,i10,2019,112733,Petrol,Manual,First Owner,10.1,1032,1003999.9999999999
+Tata,Nexon,2008,132046,LPG,Automatic,Third Owner,20.1,1062,2207000.0
+Renault,Duster,2012,113194,LPG,Manual,Third Owner,17.6,1655,374000.0
+Mahindra,XUV500,2010,69001,CNG,Manual,Second Owner,24.0,1866,2218000.0
+Toyota,Fortuner,2005,98191,Petrol,Manual,First Owner,12.4,1541,2041000.0
+Honda,Jazz,2015,122721,CNG,Manual,Fourth & Above Owner,19.4,1581,1148000.0
+Honda,City,2020,52829,CNG,Manual,Third Owner,16.0,1194,643000.0
+Volkswagen,Polo,2019,125931,Diesel,Automatic,Second Owner,13.2,1046,653000.0
+Honda,Jazz,2012,62942,Petrol,Manual,Second Owner,18.1,1135,1413000.0
+Hyundai,Verna,2018,62646,CNG,Automatic,First Owner,12.8,1874,2311000.0
+Ford,Endeavour,2009,129940,Diesel,Automatic,First Owner,15.7,1390,2431000.0
+Mahindra,XUV500,2005,29041,Diesel,Automatic,Second Owner,20.7,1775,2465000.0
+Hyundai,Creta,2021,109946,Diesel,Manual,Fourth & Above Owner,13.6,1202,723000.0
+Chevrolet,Spark,2022,6955,Petrol,Automatic,First Owner,12.3,880,1028999.9999999999
+Ford,Ecosport,2017,66203,Petrol,Automatic,Fourth & Above Owner,11.7,2189,491000.0
+Renault,Kwid,2015,71189,Petrol,Manual,Second Owner,14.2,1583,1714000.0
+Volkswagen,Taigun,2011,102957,CNG,Automatic,Second Owner,10.3,1729,762000.0
+Renault,Kwid,2015,77433,CNG,Automatic,Second Owner,22.2,1255,379000.0
+Ford,Ecosport,2012,143887,Petrol,Manual,Fourth & Above Owner,20.6,1103,430999.99999999994
+Toyota,Innova,2021,39426,Diesel,Automatic,First Owner,10.8,1925,763000.0
+Maruti,Baleno,2021,142804,Diesel,Automatic,Fourth & Above Owner,23.6,1866,1291000.0
+Mahindra,Bolero,2012,119710,CNG,Manual,Fourth & Above Owner,12.0,1703,1198000.0
+Honda,Jazz,2017,121519,LPG,Automatic,First Owner,23.5,1007,347000.0
+Mahindra,Scorpio,2019,52756,Petrol,Automatic,Third Owner,15.8,1606,2364000.0
+Hyundai,Creta,2022,14086,Diesel,Manual,First Owner,15.3,1558,1860000.0000000002
+Renault,Triber,2016,127614,Petrol,Manual,Second Owner,10.6,1936,195000.0
+Chevrolet,Beat,2019,121227,Petrol,Manual,Fourth & Above Owner,17.1,2166,1567000.0
+Chevrolet,Spark,2016,116405,LPG,Manual,First Owner,16.9,941,872000.0000000001
+Renault,Triber,2011,53555,Diesel,Automatic,First Owner,12.7,2025,582000.0
+Honda,WR-V,2012,36874,LPG,Manual,Third Owner,19.4,1131,191000.0
+Mahindra,Bolero,2012,54736,LPG,Automatic,Second Owner,23.1,1243,1427000.0
+Maruti,Baleno,2017,142126,Diesel,Automatic,Third Owner,25.0,1479,1471000.0
+Volkswagen,Polo,2019,15003,Diesel,Automatic,Third Owner,13.9,1491,238000.0
+Hyundai,i10,2005,63608,Diesel,Automatic,Fourth & Above Owner,21.4,1742,977999.9999999999
+Tata,Nano,2018,114614,Petrol,Manual,Fourth & Above Owner,13.4,1135,1055000.0
+Renault,Kiger,2006,58860,Diesel,Manual,First Owner,19.5,1738,2125000.0
+Ford,Ecosport,2009,83205,Diesel,Automatic,Third Owner,14.6,1241,1769000.0000000002
+Honda,WR-V,2015,95276,Diesel,Automatic,First Owner,21.4,2119,1436000.0
+Hyundai,Creta,2016,148178,Diesel,Manual,Second Owner,21.3,2156,1191000.0
+Ford,Endeavour,2013,84719,LPG,Automatic,Second Owner,19.8,1934,2465000.0
+Volkswagen,Taigun,2007,103472,Diesel,Automatic,Fourth & Above Owner,16.8,1783,2064000.0
+Maruti,Dzire,2011,79245,Diesel,Automatic,Second Owner,24.4,1058,1134000.0
+Renault,Kiger,2011,60568,CNG,Automatic,Second Owner,19.2,1642,1646000.0
+Maruti,Dzire,2014,21167,Diesel,Manual,Second Owner,22.5,2102,2080999.9999999998
+Tata,Tiago,2014,54868,CNG,Automatic,First Owner,13.3,1150,1638000.0
+Toyota,Innova,2016,83846,CNG,Automatic,Third Owner,15.5,1957,1347000.0
+Tata,Nexon,2018,128438,Diesel,Automatic,Fourth & Above Owner,22.1,2150,944000.0
+Chevrolet,Cruze,2017,71339,LPG,Automatic,Fourth & Above Owner,23.1,1878,784000.0
+Chevrolet,Cruze,2015,66895,Petrol,Automatic,Third Owner,20.4,1278,1019000.0
+Chevrolet,Sail,2014,7042,CNG,Manual,Third Owner,17.8,1940,264000.0
+Toyota,Glanza,2010,125484,LPG,Manual,Fourth & Above Owner,11.2,1447,1080000.0
+Hyundai,Verna,2016,118981,CNG,Automatic,First Owner,21.4,1063,2174000.0
+Tata,Nano,2017,45393,LPG,Automatic,Third Owner,13.2,1204,2177000.0
+Chevrolet,Beat,2020,137844,LPG,Manual,Third Owner,12.0,1920,2070000.0
+Maruti,Alto,2011,100210,CNG,Manual,First Owner,24.9,2079,1786000.0
+Chevrolet,Sail,2017,105817,Diesel,Automatic,First Owner,14.4,1835,1654000.0
+Renault,Kiger,2010,149971,Diesel,Automatic,First Owner,18.0,1188,1134000.0
+Volkswagen,Taigun,2021,120217,CNG,Manual,Second Owner,15.2,1520,368000.0
+Renault,Kwid,2007,105804,Petrol,Manual,Second Owner,15.8,1957,1835000.0000000002
+Toyota,Glanza,2009,44722,LPG,Manual,Third Owner,13.7,963,1426000.0
+Renault,Triber,2011,142398,Diesel,Manual,Fourth & Above Owner,16.5,1979,1737000.0
+Tata,Tigor,2022,73187,Petrol,Automatic,Fourth & Above Owner,18.0,2046,1441000.0
+Renault,Kiger,2022,15868,LPG,Automatic,First Owner,16.1,1141,2122000.0
+Renault,Duster,2011,65419,LPG,Automatic,Fourth & Above Owner,20.1,1534,409999.99999999994
+Hyundai,i20,2005,10948,Diesel,Automatic,Fourth & Above Owner,16.4,1554,1133000.0
+Hyundai,i10,2010,47850,CNG,Manual,Fourth & Above Owner,17.0,1221,932000.0
+Renault,Duster,2018,24739,Diesel,Automatic,Second Owner,22.2,1490,2269000.0
+Tata,Tiago,2005,84798,CNG,Automatic,Fourth & Above Owner,19.4,1634,286000.0
+Chevrolet,Cruze,2021,86393,CNG,Automatic,First Owner,10.4,1622,564000.0
+Renault,Triber,2010,71971,Petrol,Manual,Third Owner,15.0,1173,1682000.0
+Tata,Tigor,2005,126181,Diesel,Automatic,Third Owner,22.4,1351,1741000.0
+Renault,Kwid,2011,43608,LPG,Manual,Second Owner,12.7,1168,1526000.0
+Honda,Jazz,2013,14403,CNG,Manual,Second Owner,11.9,1224,2032999.9999999998
+Maruti,Baleno,2017,64132,LPG,Automatic,First Owner,20.3,853,2372000.0
+Hyundai,Verna,2022,147150,Petrol,Automatic,Second Owner,22.5,1954,1122000.0
+Chevrolet,Sail,2008,30465,CNG,Automatic,Fourth & Above Owner,23.9,1601,968000.0
+Toyota,Innova,2006,146979,Diesel,Automatic,Third Owner,16.1,1115,2380000.0
+Maruti,Dzire,2017,102679,Diesel,Automatic,First Owner,23.3,1852,592000.0
+Mahindra,Scorpio,2011,143143,LPG,Automatic,Third Owner,11.9,963,215000.0
+Ford,Figo,2010,131306,CNG,Manual,Third Owner,13.5,2003,685000.0
+Tata,Tiago,2009,60378,CNG,Automatic,Second Owner,16.6,1282,1711000.0
+Chevrolet,Sail,2021,29730,LPG,Automatic,First Owner,11.7,2062,484000.0
+Ford,Endeavour,2020,116989,CNG,Automatic,First Owner,15.8,1921,1083000.0
+Renault,Kiger,2012,68319,CNG,Manual,Fourth & Above Owner,10.6,2167,2429000.0
+Tata,Nexon,2021,108649,Diesel,Manual,First Owner,17.3,1865,225000.0
+Tata,Nano,2016,101918,CNG,Automatic,Second Owner,15.1,1247,2200000.0
+Volkswagen,Polo,2015,19528,LPG,Manual,Third Owner,12.2,1457,811999.9999999999
+Ford,Endeavour,2020,12362,Petrol,Manual,Second Owner,13.3,1456,2138000.0
+Honda,WR-V,2007,71409,Petrol,Manual,Third Owner,15.6,937,911999.9999999999
+Tata,Nano,2006,42869,CNG,Automatic,First Owner,22.3,1000,944000.0
+Mahindra,XUV500,2005,46472,CNG,Automatic,First Owner,11.7,950,2189000.0
+Ford,Ecosport,2005,125344,Petrol,Automatic,First Owner,18.3,1943,1113000.0
+Tata,Tiago,2020,12818,CNG,Automatic,Second Owner,19.4,1798,2473000.0
+Hyundai,i20,2007,8808,LPG,Manual,Fourth & Above Owner,12.9,1183,1327000.0
+Ford,Ecosport,2022,33255,Diesel,Automatic,Third Owner,11.3,1813,1118000.0
+Toyota,Fortuner,2022,118931,CNG,Automatic,Third Owner,11.8,1442,1545000.0
+Maruti,Alto,2016,114326,LPG,Automatic,Second Owner,14.8,1978,1328000.0
+Ford,Figo,2015,28338,LPG,Manual,Third Owner,22.3,1839,1902000.0
+Ford,Figo,2020,113768,Diesel,Manual,Second Owner,17.2,2082,409000.0
+Renault,Kiger,2005,123480,LPG,Manual,Fourth & Above Owner,10.9,1782,209000.0
+Honda,Jazz,2010,75243,Petrol,Manual,Fourth & Above Owner,20.4,2095,1134000.0
+Renault,Duster,2005,6857,Diesel,Manual,First Owner,20.8,1133,572000.0
+Toyota,Etios,2019,58466,Diesel,Manual,Third Owner,16.7,1985,591000.0
+Ford,Figo,2013,146203,Diesel,Manual,Fourth & Above Owner,16.0,1440,834000.0
+Toyota,Innova,2007,81347,CNG,Automatic,First Owner,11.9,2062,385000.0
+Volkswagen,Taigun,2019,103318,Diesel,Manual,Second Owner,24.3,2089,693000.0
+Mahindra,XUV500,2005,65369,LPG,Automatic,Third Owner,10.5,1443,1873000.0
+Tata,Nexon,2017,59384,CNG,Automatic,Third Owner,24.2,2036,284000.0
+Maruti,Dzire,2007,107006,Diesel,Manual,First Owner,13.6,1187,2282000.0
+Ford,Figo,2010,52169,CNG,Manual,First Owner,13.0,1422,1428000.0
+Hyundai,i10,2018,39685,CNG,Automatic,Third Owner,16.2,969,2431000.0
+Tata,Tigor,2012,129884,Diesel,Manual,Second Owner,20.6,1249,2168000.0
+Hyundai,i20,2016,10426,CNG,Automatic,Third Owner,24.6,1002,1208000.0
+Toyota,Etios,2010,57206,CNG,Automatic,Second Owner,18.2,1275,1596000.0
+Toyota,Etios,2020,128257,Diesel,Manual,First Owner,12.0,1692,1148000.0
+Ford,Endeavour,2006,88969,CNG,Automatic,Third Owner,14.6,1888,526000.0
+Toyota,Fortuner,2020,95799,LPG,Automatic,Second Owner,24.6,862,221000.0
+Chevrolet,Sail,2014,95834,Petrol,Automatic,First Owner,15.1,1518,1278000.0
+Hyundai,i10,2006,81844,Diesel,Manual,Fourth & Above Owner,22.0,2032,2314000.0
+Ford,Figo,2015,60098,Diesel,Automatic,Second Owner,20.5,1764,2032000.0
+Renault,Triber,2006,103651,LPG,Manual,First Owner,21.2,822,575000.0
+Mahindra,Scorpio,2016,137958,CNG,Automatic,Second Owner,11.1,2086,1277000.0
+Volkswagen,Ameo,2016,149945,Diesel,Manual,Fourth & Above Owner,17.2,1294,1248000.0
+Honda,Amaze,2013,38860,CNG,Automatic,First Owner,11.6,2134,2052000.0
+Maruti,Baleno,2022,141237,Petrol,Automatic,First Owner,24.9,1918,2165000.0
+Hyundai,Creta,2006,7540,Petrol,Manual,Fourth & Above Owner,12.7,1719,1729000.0
+Honda,City,2022,77231,LPG,Automatic,Fourth & Above Owner,12.8,1028,2127000.0
+Volkswagen,Ameo,2016,114095,CNG,Manual,Second Owner,11.7,1800,570000.0
+Chevrolet,Sail,2016,42002,Diesel,Manual,First Owner,15.1,1149,650000.0
+Renault,Kiger,2020,58148,Petrol,Automatic,Second Owner,14.6,1779,2345000.0
+Volkswagen,Ameo,2008,149769,Diesel,Manual,Second Owner,12.3,1288,2316000.0
+Renault,Kwid,2013,141640,Diesel,Manual,Fourth & Above Owner,24.8,1110,1312000.0
+Toyota,Fortuner,2018,147820,LPG,Manual,Fourth & Above Owner,24.9,2171,333000.0
+Mahindra,Scorpio,2011,74950,CNG,Manual,First Owner,13.1,1163,2151000.0
+Chevrolet,Cruze,2017,100565,LPG,Automatic,First Owner,22.9,1251,2164000.0
+Mahindra,Scorpio,2006,42323,Diesel,Manual,First Owner,21.1,1804,1837000.0
+Hyundai,Verna,2010,73483,Diesel,Automatic,First Owner,21.6,1782,878999.9999999999
+Mahindra,Scorpio,2021,113534,LPG,Manual,Fourth & Above Owner,19.6,1195,361000.0
+Mahindra,TUV300,2020,5963,CNG,Automatic,Second Owner,21.2,1094,796000.0
+Chevrolet,Cruze,2015,99770,CNG,Manual,Third Owner,16.2,1959,2205000.0
+Renault,Duster,2009,132134,Diesel,Manual,Third Owner,14.7,2168,985000.0
+Tata,Tigor,2011,128352,LPG,Manual,Second Owner,19.2,2100,1506000.0
+Ford,Ecosport,2012,133962,CNG,Manual,Second Owner,16.6,1551,1755999.9999999998
+Tata,Tiago,2010,51360,Petrol,Manual,First Owner,12.6,1783,249000.00000000003
+Tata,Nano,2018,117073,Petrol,Automatic,Second Owner,22.8,1521,1206000.0
+Mahindra,XUV500,2016,109870,Diesel,Automatic,Fourth & Above Owner,22.6,1604,1349000.0
+Maruti,Swift,2007,134614,LPG,Manual,Second Owner,11.2,1077,415000.00000000006
+Volkswagen,Polo,2013,40557,Petrol,Automatic,First Owner,14.8,1664,2151000.0
+Mahindra,Scorpio,2008,64217,Petrol,Manual,Fourth & Above Owner,17.6,1485,2425000.0
+Chevrolet,Beat,2014,102250,CNG,Automatic,Fourth & Above Owner,17.3,889,2237000.0
+Mahindra,Bolero,2020,54156,Petrol,Automatic,Fourth & Above Owner,13.0,1553,994999.9999999999
+Honda,City,2016,130905,Petrol,Manual,Second Owner,16.6,1053,530000.0
+Ford,Figo,2013,146265,CNG,Manual,Second Owner,16.6,886,2244000.0
+Chevrolet,Sail,2021,22614,Diesel,Manual,Fourth & Above Owner,20.3,1109,603000.0
+Ford,Figo,2015,86428,CNG,Manual,Fourth & Above Owner,19.8,1210,1336000.0
+Chevrolet,Cruze,2012,62133,Diesel,Manual,First Owner,17.3,1623,1794000.0000000002
+Toyota,Etios,2018,22889,CNG,Automatic,Second Owner,19.4,1532,1632000.0
+Honda,Amaze,2008,27858,CNG,Manual,Third Owner,20.5,1576,689000.0
+Chevrolet,Beat,2010,58366,Petrol,Manual,Second Owner,10.1,1978,528000.0
+Toyota,Etios,2005,136250,Petrol,Automatic,First Owner,14.0,1020,1486000.0
+Honda,WR-V,2009,20436,Petrol,Manual,First Owner,23.9,928,775000.0
+Hyundai,i20,2005,104314,LPG,Automatic,Fourth & Above Owner,17.7,1219,508000.0
+Mahindra,Scorpio,2011,80048,Petrol,Automatic,First Owner,23.3,1269,1254000.0
+Renault,Duster,2022,91426,LPG,Automatic,Fourth & Above Owner,14.3,980,2396000.0
+Hyundai,Verna,2007,119533,CNG,Manual,Fourth & Above Owner,19.9,874,2140000.0
+Ford,Endeavour,2009,23397,Diesel,Manual,Second Owner,15.4,2019,1850000.0
+Volkswagen,Ameo,2014,138812,LPG,Automatic,Second Owner,21.1,1996,2120000.0
+Tata,Nano,2021,103638,CNG,Automatic,Second Owner,23.3,1397,1003999.9999999999
+Volkswagen,Taigun,2010,149424,Petrol,Manual,Second Owner,18.9,2093,922000.0000000001
+Honda,Jazz,2005,66143,CNG,Automatic,Third Owner,16.2,983,1127000.0
+Volkswagen,Ameo,2014,85042,Diesel,Automatic,Fourth & Above Owner,14.5,1880,531000.0
+Maruti,Baleno,2012,51832,Petrol,Manual,First Owner,10.9,1668,1544000.0
+Hyundai,Verna,2015,38798,Diesel,Manual,Fourth & Above Owner,15.4,895,2361000.0
+Mahindra,Scorpio,2009,105462,Petrol,Manual,First Owner,12.7,1916,247000.00000000003
+Tata,Tiago,2022,137364,Diesel,Automatic,Fourth & Above Owner,13.1,1968,1245000.0
+Renault,Kiger,2010,126952,CNG,Manual,First Owner,11.4,1930,471000.0
+Renault,Triber,2014,138631,LPG,Automatic,First Owner,17.6,1490,918000.0
+Ford,Aspire,2011,35918,LPG,Automatic,First Owner,14.3,1139,721000.0
+Tata,Nano,2014,120578,Diesel,Manual,Second Owner,12.0,1910,356000.0
+Ford,Endeavour,2011,103545,Diesel,Manual,Third Owner,23.6,1749,1627000.0
+Renault,Kwid,2022,122037,Petrol,Manual,Fourth & Above Owner,16.2,904,533000.0
+Mahindra,TUV300,2021,81836,LPG,Automatic,Fourth & Above Owner,22.5,1710,2242000.0
+Mahindra,Scorpio,2012,86203,Diesel,Automatic,Fourth & Above Owner,13.5,1628,1951000.0000000002
+Honda,WR-V,2012,147169,Diesel,Manual,First Owner,11.8,1715,1295000.0
+Mahindra,XUV500,2019,56797,Diesel,Automatic,Third Owner,24.9,1921,884000.0
+Honda,Jazz,2015,103929,Diesel,Manual,Third Owner,20.9,1099,2011000.0
+Ford,Endeavour,2006,34375,Petrol,Automatic,Third Owner,16.3,926,654000.0
+Maruti,Baleno,2005,76818,LPG,Manual,Fourth & Above Owner,15.8,1363,703000.0
+Honda,Amaze,2011,134529,Petrol,Automatic,Third Owner,19.7,1949,1526000.0
+Tata,Tigor,2018,138634,CNG,Automatic,Second Owner,15.5,1252,362000.0
+Volkswagen,Polo,2021,47691,LPG,Automatic,Fourth & Above Owner,19.1,1074,598000.0
+Toyota,Etios,2013,80993,Diesel,Manual,First Owner,20.2,1737,1310000.0
+Honda,Jazz,2019,33203,Diesel,Automatic,Second Owner,14.3,1927,569000.0
+Tata,Tigor,2005,61815,LPG,Manual,Fourth & Above Owner,11.6,1661,1785000.0000000002
+Toyota,Etios,2005,50585,CNG,Automatic,Fourth & Above Owner,20.6,1945,1980000.0
+Hyundai,Verna,2013,91762,CNG,Automatic,First Owner,11.7,860,1067000.0
+Honda,City,2006,87511,LPG,Manual,Second Owner,23.4,2168,408000.0
+Renault,Triber,2017,15284,LPG,Automatic,Third Owner,21.4,1476,653000.0
+Honda,Amaze,2007,59383,Diesel,Manual,Fourth & Above Owner,22.9,845,451000.0
+Ford,Ecosport,2007,115297,Petrol,Automatic,Second Owner,10.9,807,2449000.0
+Volkswagen,Ameo,2016,119825,LPG,Manual,Third Owner,22.8,1877,964000.0
+Toyota,Etios,2018,52835,CNG,Automatic,Third Owner,18.8,1599,2139000.0
+Toyota,Innova,2015,142216,CNG,Manual,Second Owner,23.2,1394,778000.0
+Honda,City,2019,41407,Diesel,Manual,Fourth & Above Owner,15.4,859,617000.0
+Toyota,Fortuner,2021,20878,Petrol,Automatic,Fourth & Above Owner,13.6,1312,2279000.0
+Ford,Figo,2008,99109,CNG,Manual,First Owner,23.6,1286,2276000.0
+Honda,WR-V,2022,76276,CNG,Automatic,Second Owner,14.4,1422,408000.0
+Renault,Duster,2010,12846,Petrol,Manual,Second Owner,12.5,1738,202000.0
+Mahindra,XUV500,2006,34517,Petrol,Manual,Third Owner,23.1,1177,1576000.0
+Mahindra,Bolero,2005,63615,LPG,Manual,Second Owner,17.5,2010,2450000.0
+Toyota,Etios,2016,109585,CNG,Manual,Third Owner,12.0,1176,1884000.0
+Maruti,Baleno,2009,42499,CNG,Manual,Fourth & Above Owner,12.6,1893,1154000.0
+Volkswagen,Vento,2005,60931,LPG,Automatic,Fourth & Above Owner,16.3,813,2039000.0
+Volkswagen,Ameo,2017,12079,LPG,Automatic,Third Owner,20.4,1244,1322000.0
+Chevrolet,Cruze,2020,32328,CNG,Automatic,Fourth & Above Owner,22.7,1306,1271000.0
+Maruti,Swift,2009,125959,CNG,Automatic,First Owner,17.7,1875,827000.0
+Mahindra,Scorpio,2006,22380,CNG,Automatic,Third Owner,13.3,1713,312000.0
+Toyota,Etios,2007,28178,LPG,Manual,Third Owner,21.8,2152,2001000.0000000002
+Ford,Endeavour,2021,95008,CNG,Manual,Second Owner,12.9,1988,1838000.0
+Chevrolet,Spark,2005,13210,Diesel,Automatic,Fourth & Above Owner,24.4,1139,1099000.0
+Volkswagen,Taigun,2011,148097,CNG,Manual,Third Owner,23.1,1841,731000.0
+Tata,Nano,2020,41696,Diesel,Manual,Third Owner,20.6,2131,2175000.0
+Mahindra,Bolero,2012,104925,LPG,Manual,Fourth & Above Owner,22.8,1698,227000.0
+Volkswagen,Polo,2006,123951,CNG,Automatic,Third Owner,21.3,1635,631000.0
+Hyundai,i10,2018,24088,Petrol,Automatic,Third Owner,16.8,856,364000.0
+Ford,Ecosport,2022,134885,Petrol,Manual,First Owner,24.6,1277,194000.0
+Toyota,Fortuner,2018,118811,CNG,Manual,First Owner,15.7,1286,2068000.0
+Mahindra,TUV300,2012,72406,Diesel,Automatic,Third Owner,18.8,1328,1687000.0
+Honda,Jazz,2010,6019,Diesel,Manual,First Owner,23.0,822,1622000.0
+Mahindra,Bolero,2015,80686,LPG,Manual,First Owner,17.9,1261,1780000.0
+Maruti,Dzire,2012,27060,Diesel,Manual,Third Owner,18.5,1162,1332000.0
+Toyota,Etios,2012,48108,CNG,Manual,Third Owner,16.4,1093,1497000.0
+Mahindra,TUV300,2015,69339,LPG,Automatic,Third Owner,20.5,2149,1185000.0
+Honda,Jazz,2017,81250,CNG,Automatic,Second Owner,19.0,2043,574000.0
+Chevrolet,Beat,2013,85508,Petrol,Automatic,Second Owner,15.1,1723,1980999.9999999998
+Honda,WR-V,2010,97539,LPG,Manual,Fourth & Above Owner,14.0,1408,1258000.0
+Hyundai,Creta,2018,47663,CNG,Manual,Second Owner,23.9,1281,1530000.0
+Volkswagen,Polo,2009,36941,LPG,Automatic,Fourth & Above Owner,22.0,1950,1842000.0000000002
+Volkswagen,Taigun,2012,37867,LPG,Automatic,Fourth & Above Owner,23.8,1213,775000.0
+Chevrolet,Sail,2022,142404,LPG,Automatic,First Owner,15.6,2017,2039000.0
+Volkswagen,Vento,2015,104399,CNG,Automatic,Second Owner,19.9,1101,1760000.0000000002
+Renault,Triber,2014,91760,CNG,Automatic,Fourth & Above Owner,22.8,1882,582000.0
+Renault,Kwid,2014,66058,Petrol,Manual,Second Owner,16.5,1945,902999.9999999999
+Honda,Jazz,2009,47534,LPG,Manual,Third Owner,10.4,1068,263000.0
+Mahindra,TUV300,2008,119163,CNG,Manual,Second Owner,21.7,1419,1548000.0
+Ford,Ecosport,2009,107056,Diesel,Automatic,Fourth & Above Owner,22.9,1768,2342000.0
+Hyundai,i20,2013,94996,LPG,Manual,Fourth & Above Owner,18.6,1385,1354000.0
+Chevrolet,Spark,2012,43085,LPG,Automatic,Third Owner,19.6,1276,2009000.0
+Hyundai,Creta,2008,11671,Diesel,Automatic,First Owner,17.4,1144,1100000.0
+Maruti,Swift,2012,36168,Petrol,Manual,Third Owner,16.4,2078,599000.0
+Honda,WR-V,2013,51557,LPG,Automatic,Second Owner,20.4,886,894999.9999999999
+Volkswagen,Vento,2020,74107,CNG,Manual,Fourth & Above Owner,21.7,1841,967000.0
+Renault,Duster,2013,117389,Petrol,Manual,Third Owner,19.2,1939,1488000.0
+Chevrolet,Cruze,2021,136239,CNG,Automatic,Second Owner,18.3,1674,1544000.0
+Maruti,Dzire,2011,96208,CNG,Manual,First Owner,22.8,2074,1329000.0
+Toyota,Glanza,2016,118637,LPG,Automatic,Second Owner,17.7,851,2265000.0
+Ford,Figo,2021,45456,Petrol,Automatic,Second Owner,23.1,1233,383000.0
+Toyota,Etios,2021,120936,Diesel,Automatic,Third Owner,13.1,959,1211000.0
+Maruti,Baleno,2012,46126,Diesel,Manual,Fourth & Above Owner,20.6,1499,1811000.0
+Maruti,Alto,2011,70981,Petrol,Automatic,Fourth & Above Owner,16.7,1635,1477000.0
+Mahindra,TUV300,2020,48317,Diesel,Manual,First Owner,19.7,1498,1629000.0
+Chevrolet,Sail,2008,121036,CNG,Automatic,First Owner,21.0,1119,1863000.0
+Hyundai,i20,2006,124943,LPG,Automatic,Second Owner,18.7,2167,2177000.0
+Chevrolet,Sail,2022,136832,LPG,Automatic,First Owner,10.1,1341,1437000.0
+Hyundai,i10,2014,115129,LPG,Automatic,Second Owner,19.3,2190,2247000.0
+Ford,Endeavour,2015,145334,LPG,Manual,First Owner,14.7,2021,1099000.0
+Maruti,Baleno,2005,77183,Petrol,Manual,Second Owner,16.2,1691,1334000.0
+Hyundai,i10,2005,105684,Petrol,Automatic,Third Owner,20.7,1577,322000.0
+Renault,Triber,2015,107357,Diesel,Automatic,Third Owner,23.4,2185,1234000.0
+Tata,Tiago,2009,143095,LPG,Automatic,Fourth & Above Owner,19.2,2145,2388000.0
+Tata,Nano,2012,87444,Petrol,Automatic,Fourth & Above Owner,24.0,864,292000.0
+Renault,Triber,2006,55343,LPG,Automatic,First Owner,15.2,2101,1434000.0
+Renault,Kiger,2019,64047,Petrol,Manual,Fourth & Above Owner,23.9,990,187000.0
+Ford,Endeavour,2009,59759,LPG,Manual,Third Owner,21.9,1765,1723999.9999999998
+Honda,Amaze,2011,145427,Petrol,Automatic,First Owner,12.9,1167,1964999.9999999998
+Renault,Kwid,2007,123790,LPG,Automatic,Third Owner,19.0,1050,1878000.0
+Toyota,Etios,2009,61376,CNG,Automatic,Second Owner,22.9,1733,1747000.0
+Volkswagen,Vento,2013,48454,Diesel,Automatic,Fourth & Above Owner,24.3,1976,1926000.0000000002
+Toyota,Etios,2017,90748,Diesel,Manual,First Owner,14.3,821,1416000.0
+Honda,WR-V,2013,31249,LPG,Automatic,First Owner,12.5,1631,554000.0
+Renault,Duster,2018,6700,LPG,Manual,Third Owner,20.8,1907,2148000.0
+Volkswagen,Ameo,2007,134426,LPG,Manual,Fourth & Above Owner,18.9,1486,1366000.0
+Maruti,Baleno,2006,83278,CNG,Manual,Third Owner,11.9,1356,1007000.0
+Honda,WR-V,2013,95834,Diesel,Manual,Second Owner,22.5,1207,863000.0000000001
+Toyota,Fortuner,2021,101556,CNG,Automatic,Second Owner,20.9,1023,770000.0
+Maruti,Dzire,2020,73727,LPG,Automatic,Second Owner,17.7,1583,513000.0
+Renault,Kiger,2020,42259,CNG,Manual,Fourth & Above Owner,10.7,2195,1044999.9999999999
+Volkswagen,Vento,2019,95911,Petrol,Automatic,Second Owner,17.7,947,369000.0
+Toyota,Fortuner,2012,98271,LPG,Manual,First Owner,17.2,1213,2105000.0
+Volkswagen,Taigun,2011,50660,LPG,Automatic,Fourth & Above Owner,11.2,2006,992000.0
+Tata,Tiago,2013,84147,Diesel,Manual,Fourth & Above Owner,12.6,869,463999.99999999994
+Honda,City,2005,91151,LPG,Manual,First Owner,21.1,1731,325000.0
+Tata,Tiago,2008,118071,LPG,Automatic,Fourth & Above Owner,20.4,1750,853999.9999999999
+Ford,Aspire,2012,103030,Diesel,Automatic,Fourth & Above Owner,18.4,1893,311000.0
+Ford,Endeavour,2009,58423,Petrol,Manual,Second Owner,15.1,2037,951000.0
+Renault,Triber,2016,125381,LPG,Automatic,Fourth & Above Owner,21.4,1886,2388000.0
+Volkswagen,Polo,2005,20738,Petrol,Manual,Fourth & Above Owner,18.7,1515,2184000.0
+Ford,Aspire,2005,50693,CNG,Automatic,Third Owner,17.3,1127,1705999.9999999998
+Tata,Nexon,2005,66653,Diesel,Automatic,First Owner,17.6,1485,1155000.0
+Volkswagen,Ameo,2011,85010,Petrol,Manual,Fourth & Above Owner,12.3,1118,380000.0
+Chevrolet,Beat,2006,75051,Diesel,Manual,Second Owner,15.3,2080,405000.0
+Chevrolet,Beat,2014,54076,Diesel,Manual,Fourth & Above Owner,23.7,1634,1497000.0
+Toyota,Fortuner,2016,80700,Petrol,Manual,Third Owner,22.4,957,610000.0
+Tata,Nexon,2006,147686,CNG,Manual,Third Owner,14.4,1278,1511000.0
+Maruti,Alto,2016,30418,Petrol,Automatic,Fourth & Above Owner,13.2,1358,966000.0
+Hyundai,i10,2015,144198,CNG,Manual,First Owner,16.5,1003,1494000.0
+Renault,Triber,2020,25186,Petrol,Manual,First Owner,23.9,1427,1269000.0
+Ford,Ecosport,2019,108198,LPG,Manual,Fourth & Above Owner,16.5,1972,498000.00000000006
+Mahindra,Scorpio,2013,21475,Diesel,Automatic,Second Owner,10.8,1603,2016000.0
+Maruti,Swift,2007,14194,LPG,Manual,First Owner,16.2,1491,619000.0
+Tata,Nexon,2019,143788,Diesel,Manual,Second Owner,22.9,2185,1208000.0
+Mahindra,Bolero,2007,16427,Diesel,Automatic,First Owner,17.9,2195,272000.0
+Volkswagen,Taigun,2014,29508,CNG,Manual,Fourth & Above Owner,22.0,1001,868000.0
+Volkswagen,Polo,2006,122319,LPG,Manual,Second Owner,11.3,1389,1215000.0
+Hyundai,i20,2012,55301,CNG,Automatic,Third Owner,22.4,1484,2493000.0
+Toyota,Fortuner,2021,104051,Diesel,Automatic,Fourth & Above Owner,16.1,1133,2111000.0
+Hyundai,i20,2012,144536,LPG,Manual,Fourth & Above Owner,18.1,1739,263000.0
+Tata,Tiago,2013,128334,Diesel,Manual,Fourth & Above Owner,24.5,1838,512000.0
+Toyota,Etios,2013,92057,Diesel,Manual,Fourth & Above Owner,10.8,1774,1450000.0
+Chevrolet,Spark,2016,132538,CNG,Manual,First Owner,14.2,2059,811000.0
+Honda,Amaze,2007,97435,Petrol,Manual,Fourth & Above Owner,11.1,2184,823000.0
+Renault,Triber,2021,6690,Petrol,Manual,Fourth & Above Owner,24.3,1085,1605999.9999999998
+Honda,Jazz,2005,114822,CNG,Manual,Fourth & Above Owner,10.5,1404,769000.0
+Mahindra,Bolero,2014,134737,CNG,Manual,Fourth & Above Owner,12.6,993,2431000.0
+Ford,Aspire,2011,59491,CNG,Automatic,Second Owner,25.0,920,926000.0
+Chevrolet,Beat,2010,115063,CNG,Manual,Second Owner,23.8,2057,1605000.0
+Chevrolet,Cruze,2018,145220,Petrol,Automatic,First Owner,22.2,926,457000.0
+Ford,Figo,2012,66304,Diesel,Manual,Fourth & Above Owner,17.8,1435,2254000.0
+Ford,Figo,2011,61585,LPG,Automatic,Fourth & Above Owner,16.9,1100,682000.0
+Tata,Tiago,2018,80201,Diesel,Manual,Third Owner,21.0,960,1130000.0
+Renault,Duster,2007,103004,Petrol,Automatic,Fourth & Above Owner,17.4,892,1101000.0
+Ford,Endeavour,2007,24459,Petrol,Automatic,Fourth & Above Owner,17.6,2152,2150000.0
+Renault,Duster,2013,30406,CNG,Manual,Second Owner,13.9,1578,1605999.9999999998
+Volkswagen,Vento,2020,135837,Diesel,Manual,First Owner,19.1,1028,1855999.9999999998
+Tata,Tigor,2014,54354,CNG,Automatic,First Owner,21.2,1104,1446000.0
+Toyota,Innova,2009,128091,Diesel,Automatic,Second Owner,17.7,955,2127000.0
+Tata,Tigor,2010,137421,LPG,Automatic,First Owner,19.4,1655,678000.0
+Hyundai,Verna,2007,104670,Diesel,Automatic,Third Owner,22.0,1989,691000.0
+Maruti,Dzire,2017,134273,LPG,Automatic,Fourth & Above Owner,14.1,2114,1177000.0
+Renault,Triber,2018,18132,CNG,Manual,Fourth & Above Owner,14.3,850,1835000.0000000002
+Maruti,Swift,2006,124649,Petrol,Manual,Fourth & Above Owner,10.1,973,2066000.0
+Volkswagen,Vento,2012,55967,CNG,Manual,Third Owner,13.6,1073,1372000.0
+Ford,Ecosport,2020,78500,Diesel,Automatic,Second Owner,10.5,1145,1195000.0
+Ford,Ecosport,2006,66011,LPG,Automatic,Third Owner,25.0,1507,1215000.0
+Mahindra,TUV300,2008,20221,Petrol,Manual,Fourth & Above Owner,13.8,812,2016000.0
+Renault,Duster,2011,72877,Petrol,Manual,Fourth & Above Owner,23.8,999,876000.0
+Mahindra,Bolero,2008,146695,Diesel,Manual,Fourth & Above Owner,17.9,2138,2365000.0
+Ford,Figo,2019,28363,Diesel,Automatic,Second Owner,17.9,990,1023000.0
+Volkswagen,Polo,2010,132214,LPG,Manual,Second Owner,18.0,986,1120000.0
+Renault,Kwid,2012,114560,CNG,Automatic,Third Owner,11.4,1503,1336000.0
+Toyota,Etios,2016,96685,Petrol,Automatic,Third Owner,24.8,943,574000.0
+Toyota,Innova,2009,124503,CNG,Manual,Second Owner,17.5,1615,1817000.0000000002
+Mahindra,TUV300,2019,42684,LPG,Manual,Second Owner,17.4,923,334000.0
+Tata,Tigor,2008,111999,LPG,Automatic,Fourth & Above Owner,21.5,1130,1918000.0
+Renault,Duster,2011,107769,Diesel,Automatic,First Owner,15.3,1846,885000.0
+Renault,Triber,2005,52782,LPG,Manual,First Owner,21.3,1864,2359000.0
+Ford,Aspire,2011,69970,Diesel,Automatic,First Owner,19.6,1862,2393000.0
+Honda,WR-V,2014,139693,Petrol,Manual,Third Owner,15.3,1111,1772000.0
+Honda,WR-V,2009,91290,Diesel,Manual,Third Owner,12.9,1615,366000.0
+Volkswagen,Taigun,2014,116951,LPG,Manual,Fourth & Above Owner,20.5,1289,389000.0
+Tata,Tiago,2009,146423,Petrol,Manual,Fourth & Above Owner,12.1,922,2312000.0
+Renault,Duster,2021,89234,CNG,Automatic,First Owner,18.0,1923,562000.0
+Ford,Endeavour,2009,142331,LPG,Manual,First Owner,22.7,1260,1131000.0
+Mahindra,Bolero,2008,89217,CNG,Manual,Second Owner,14.9,940,361000.0
+Renault,Triber,2006,58114,Diesel,Automatic,Second Owner,15.1,1048,1025000.0
+Chevrolet,Sail,2005,58239,Diesel,Manual,Third Owner,12.2,1904,2207000.0
+Mahindra,XUV500,2012,45064,CNG,Automatic,Second Owner,17.5,1630,2355000.0
+Mahindra,TUV300,2012,124158,Diesel,Manual,Third Owner,15.8,2035,966000.0
+Mahindra,XUV500,2021,91075,Petrol,Manual,Fourth & Above Owner,17.6,2050,2144000.0
+Volkswagen,Taigun,2008,93591,Diesel,Automatic,Fourth & Above Owner,13.8,2134,2309000.0
+Maruti,Alto,2013,143346,CNG,Automatic,Second Owner,23.1,2125,1454000.0
+Chevrolet,Spark,2012,78042,Petrol,Manual,Fourth & Above Owner,19.2,1856,386000.0
+Ford,Ecosport,2015,127730,LPG,Automatic,Fourth & Above Owner,22.2,1451,1079000.0
+Chevrolet,Beat,2006,70012,LPG,Automatic,Fourth & Above Owner,21.6,999,1869000.0000000002
+Tata,Tigor,2013,139907,LPG,Automatic,Fourth & Above Owner,14.0,1678,1522000.0
+Honda,WR-V,2019,122731,Petrol,Manual,Fourth & Above Owner,10.7,1731,1065000.0
+Hyundai,Creta,2011,138736,Diesel,Automatic,Second Owner,22.6,961,2223000.0

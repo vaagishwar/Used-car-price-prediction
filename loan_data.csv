@@ -1,0 +1,51 @@
+loan_id,loan_amount,loan_term,age,education,gender,employment_years,annual_income,credit_score,debt_to_income,loan_status
+1,5000,12,25,Bachelor,Male,2,45000,650,0.35,Paid Off
+2,15000,24,35,Master,Female,8,75000,720,0.28,Paid Off
+3,8000,18,28,High School,Male,3,35000,580,0.45,Collection
+4,12000,36,42,Bachelor,Female,15,85000,780,0.22,Paid Off
+5,3000,6,22,High School,Male,1,25000,520,0.55,Collection
+6,20000,48,38,Master,Female,12,95000,750,0.25,Paid Off
+7,7500,15,31,Bachelor,Male,5,55000,680,0.32,Paid Off
+8,25000,60,45,PhD,Female,18,120000,800,0.18,Paid Off
+9,4500,9,26,High School,Male,2,30000,540,0.48,Collection
+10,18000,30,40,Master,Female,10,80000,720,0.30,Paid Off
+11,6000,12,29,Bachelor,Male,4,50000,620,0.38,Collection
+12,22000,48,52,Master,Female,20,110000,770,0.20,Paid Off
+13,3500,6,24,High School,Female,1,28000,510,0.52,Collection
+14,16000,36,36,Bachelor,Male,9,70000,700,0.26,Paid Off
+15,9000,18,33,Bachelor,Female,6,60000,660,0.35,Paid Off
+16,11000,24,27,High School,Male,3,32000,560,0.42,Collection
+17,14000,30,41,Master,Female,13,88000,740,0.24,Paid Off
+18,5500,12,30,Bachelor,Male,5,48000,640,0.36,Collection
+19,19000,42,47,Master,Female,16,105000,760,0.22,Paid Off
+20,2800,6,23,High School,Male,1,22000,490,0.58,Collection
+21,13000,24,34,Bachelor,Female,7,65000,690,0.29,Paid Off
+22,8500,15,32,Bachelor,Male,6,52000,670,0.33,Paid Off
+23,17000,36,39,Master,Female,11,82000,730,0.27,Paid Off
+24,4200,9,25,High School,Male,2,26000,530,0.50,Collection
+25,21000,48,44,Master,Female,14,98000,750,0.23,Paid Off
+26,6500,12,28,Bachelor,Male,4,46000,610,0.39,Collection
+27,15500,30,37,Bachelor,Female,9,72000,710,0.28,Paid Off
+28,7200,15,29,High School,Male,3,34000,570,0.44,Collection
+29,24000,54,49,PhD,Female,19,125000,810,0.17,Paid Off
+30,3800,6,24,High School,Female,1,24000,500,0.54,Collection
+31,12500,24,35,Bachelor,Male,8,68000,680,0.31,Paid Off
+32,9500,18,31,Bachelor,Female,5,58000,650,0.37,Collection
+33,16500,36,38,Master,Female,10,78000,720,0.29,Paid Off
+34,5200,9,26,High School,Male,2,29000,540,0.47,Collection
+35,18500,42,43,Master,Female,15,92000,740,0.25,Paid Off
+36,7800,15,30,Bachelor,Male,5,51000,660,0.34,Paid Off
+37,20500,48,46,Master,Female,17,108000,770,0.21,Paid Off
+38,4800,9,27,High School,Male,3,31000,550,0.46,Collection
+39,14500,30,36,Bachelor,Female,8,74000,700,0.27,Paid Off
+40,6800,12,28,High School,Male,4,33000,580,0.43,Collection
+41,23000,54,50,Master,Female,21,115000,780,0.19,Paid Off
+42,3200,6,22,High School,Male,1,21000,480,0.60,Collection
+43,11500,24,34,Bachelor,Female,7,63000,670,0.32,Paid Off
+44,8800,18,32,Bachelor,Male,6,54000,640,0.36,Collection
+45,17500,36,40,Master,Female,12,85000,730,0.26,Paid Off
+46,5800,12,29,High School,Male,3,35000,590,0.41,Collection
+47,19500,42,45,Master,Female,16,100000,750,0.24,Paid Off
+48,7000,15,31,Bachelor,Male,5,49000,620,0.38,Collection
+49,22500,48,48,Master,Female,18,112000,780,0.20,Paid Off
+50,4000,6,25,High School,Male,2,27000,520,0.49,Collection
